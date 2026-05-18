@@ -1,0 +1,12 @@
+backend/venv/
+backend/db.sqlite3
+backend/media/*
+!backend/media/.gitkeep
+__pycache__/
+*.py[cod]
+.env
+node_modules/
+frontend/dist/
+frontend/vite*.log
+build/
+exe*.log
